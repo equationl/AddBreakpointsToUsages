@@ -1,0 +1,50 @@
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### IntelliJ IDEA ###
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+/.intellijPlatform/localPlatformArtifacts/IC-251.23774.435/bundledModule-intellij-platform-test-runtime-IC-251.23774.435.xml
+/.intellijPlatform/localPlatformArtifacts/IC-251.23774.435/bundledPlugin-com.intellij.java-IC-251.23774.435.xml
+/.intellijPlatform/localPlatformArtifacts/IC-251.23774.435/bundledPlugin-com.intellij.properties-IC-251.23774.435.xml
+/.intellijPlatform/coroutines-javaagent.lock
+/.intellijPlatform/self-update.lock
+/.kotlin/sessions/kotlin-compiler-350058498934403951.salive
+/.kotlin/sessions/kotlin-compiler-17402062621761748466.salive
+/.run/Run IDE with Plugin.run.xml
