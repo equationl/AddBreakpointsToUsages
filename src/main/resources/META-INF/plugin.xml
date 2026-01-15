@@ -5,15 +5,15 @@
 
     <!-- Public plugin name should be written in Title Case.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/plugin-overview-page.html#plugin-name -->
-    <name>Add Breakpoints to Usages</name>
+    <name>Add Breakpoints to Find Usages</name>
 
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
-    <vendor email="support@yourcompany.com" url="https://www.yourcompany.com">EquationL</vendor>
+    <vendor email="equationl@qq.com" url="https://likehide.com">EquationL</vendor>
 
     <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/plugin-overview-page.html#plugin-description -->
     <description><![CDATA[
-    Adds line breakpoints to all usages found by Find Usages action. Right-click in the Usage View and select "Add Line Breakpoints to All Usages" to automatically set breakpoints at each usage location.
+    Adds line breakpoints to all usages found by Find Usages action. Right-click in the Usage View and select "Add Line Breakpoints to Selected Usages" to automatically set breakpoints at each usage location.
   ]]></description>
 
     <!-- Product and plugin compatibility requirements.
@@ -32,9 +32,9 @@
     <actions>
         <action id="AddBreakpointsToUsagesAction"
                 class="com.equationl.breakpoint.AddBreakpointsToUsagesAction"
-                text="Add Line Breakpoints to All Usages"
-                description="Add line breakpoints to all usages in the current usage view">
-            <add-to-group group-id="EditMenu" anchor="last"/>
+                text="Add Line Breakpoints to Selected Usages"
+                description="Add line breakpoints to selected line in the current usage view">
+            <add-to-group group-id="UsageView.Popup" anchor="last"/>
         </action>
     </actions>
 </idea-plugin>

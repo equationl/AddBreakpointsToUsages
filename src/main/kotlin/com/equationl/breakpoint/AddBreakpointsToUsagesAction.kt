@@ -36,10 +36,14 @@ class AddBreakpointsToUsagesAction : AnAction() {
             return
         }
 
-        // 获取所有当前显示的 usages
-        val usages = usageView.usages
+        // 获取当前选中的 usages，如果没有选中任何内容，则获取所有当前显示的 usages
+        val selectedUsages = usageView.selectedUsages
+        val usages = selectedUsages.ifEmpty {
+            // 如果没有选中任何内容，使用所有可见的 usages
+            usageView.usages
+        }
 
-        if (usages.isNullOrEmpty()) {
+        if (usages.isEmpty()) {
             showNotification(project, "No usages found to add breakpoints.")
             return
         }
